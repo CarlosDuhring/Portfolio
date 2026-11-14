@@ -69,7 +69,7 @@ window.I18N = {
       "Canal de denúncias internas com painel administrativo, autenticação e acompanhamento de ocorrências.",
     "p3.desc":
       "Monitor de umidade do solo com ESP32 e dashboard web que exibe as leituras em tempo real.",
-    "p4.desc": "Sistema de cadastro com CRUD completo, validação de formulários e integração com MySQL.",
+    "p4.desc": "Mural de opiniões com cadastro, login, sessão e busca, construído em PHP e MySQL.",
     "p5.badge": "em equipe",
     "p5.desc":
       "Plataforma que conecta criadores e interessados em animais de raça, centralizando anúncios e contatos.",
@@ -168,7 +168,7 @@ window.I18N = {
     "p2.desc":
       "Internal whistleblowing channel with an admin panel, authentication and ticket tracking.",
     "p3.desc": "Soil moisture monitor with ESP32 and a web dashboard that shows readings in real time.",
-    "p4.desc": "Registration system with full CRUD, form validation and MySQL integration.",
+    "p4.desc": "Opinion board with sign-up, login, sessions and search, built in PHP and MySQL.",
     "p5.badge": "team",
     "p5.desc":
       "Platform that connects breeders and people interested in purebred animals, centralising listings and contacts.",

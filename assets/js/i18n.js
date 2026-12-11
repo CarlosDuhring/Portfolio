@@ -31,7 +31,7 @@ window.I18N = {
     "about.p2":
       "Trabalho principalmente com desenvolvimento web: interfaces em HTML, CSS e Bootstrap, back-end em Python e PHP, e bancos MySQL e PostgreSQL. Uso Linux e Docker no dia a dia e mantenho tudo versionado no Git.",
     "about.p3":
-      "Também atuo com segurança da computação — três cursos concluídos pela Cisco NetAcad e participação no seletivo da WorldSkills na modalidade Cibersegurança.",
+      "Também atuo com segurança da computação — cursos concluídos pela Cisco NetAcad e participação no seletivo da WorldSkills na modalidade Cibersegurança.",
 
     "facts.age": "Idade",
     "facts.city": "Local",
@@ -42,7 +42,7 @@ window.I18N = {
     "facts.langs": "Idiomas",
     "facts.langsValue": "PT · EN básico",
     "facts.certs": "Certificações",
-    "facts.certsValue": "6 cursos",
+    "facts.certsValue": "21 certificados",
 
     "stack.label": "stack",
     "stack.title": "Tecnologias que uso",
@@ -83,6 +83,21 @@ window.I18N = {
     "c4.name": "Lógica de Programação",
     "c5.name": "HTML5",
     "c6.name": "Inglês Básico",
+    "c7.name": "JavaScript Essentials 1",
+    "c8.name": "Network Support and Security",
+    "c9.name": "Networking Devices and Initial Configuration",
+    "c10.name": "Linux Essentials",
+    "c11.name": "Cyber Threat Management",
+    "c12.name": "Computer Hardware Basics",
+    "c13.name": "Ethical Hacker",
+    "c14.name": "Operating Systems Basics",
+    "c15.name": "Network Addressing and Basic Troubleshooting",
+    "c16.name": "Networking Basics",
+    "c17.name": "Python Essentials 2",
+    "c18.name": "Python Essentials 1",
+    "c19.name": "Introduction to Modern AI",
+    "c20.name": "WorldSkills - Introdução à Cibersegurança",
+    "c21.name": "JEDI — Jornada de Empreendedorismo, Desenvolvimento e Inovação",
     "certs.note": "Também participo do processo seletivo da WorldSkills na modalidade Cibersegurança.",
 
     "contact.label": "contato",
@@ -131,7 +146,7 @@ window.I18N = {
     "about.p2":
       "I mostly work with web development: interfaces in HTML, CSS and Bootstrap, back-end in Python and PHP, and MySQL and PostgreSQL databases. I use Linux and Docker daily and keep everything versioned with Git.",
     "about.p3":
-      "I also work with computer security — three completed Cisco NetAcad courses and the WorldSkills selection for Cybersecurity.",
+      "I also work with computer security — completed Cisco NetAcad courses and the WorldSkills selection for Cybersecurity.",
 
     "facts.age": "Age",
     "facts.city": "Location",
@@ -142,7 +157,7 @@ window.I18N = {
     "facts.langs": "Languages",
     "facts.langsValue": "PT · basic EN",
     "facts.certs": "Certifications",
-    "facts.certsValue": "6 courses",
+    "facts.certsValue": "21 certificates",
 
     "stack.label": "stack",
     "stack.title": "Technologies I use",
@@ -182,6 +197,21 @@ window.I18N = {
     "c4.name": "Logic Programming",
     "c5.name": "HTML5",
     "c6.name": "Basic English",
+    "c7.name": "JavaScript Essentials 1",
+    "c8.name": "Network Support and Security",
+    "c9.name": "Networking Devices and Initial Configuration",
+    "c10.name": "Linux Essentials",
+    "c11.name": "Cyber Threat Management",
+    "c12.name": "Computer Hardware Basics",
+    "c13.name": "Ethical Hacker",
+    "c14.name": "Operating Systems Basics",
+    "c15.name": "Network Addressing and Basic Troubleshooting",
+    "c16.name": "Networking Basics",
+    "c17.name": "Python Essentials 2",
+    "c18.name": "Python Essentials 1",
+    "c19.name": "Introduction to Modern AI",
+    "c20.name": "WorldSkills - Introdução à Cibersegurança",
+    "c21.name": "JEDI — Entrepreneurship, Development and Innovation Journey",
     "certs.note": "I'm also in the WorldSkills selection process for Cybersecurity.",
 
     "contact.label": "contact",
